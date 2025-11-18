@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+}
+
+.heading {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 32px;
+    color: #0b5345;
+}
+
+/* Grid layout */
+.founder-grid {
+    width: 80%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Card styling */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+/* Profile image */
+.card img:first-child {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* Name */
+.card h3 {
+    margin: 12px 0 6px;
+    font-size: 18px;
+}
+
+/* Role */
+.card p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Company logo */
+.company-logo {
+    margin-top: 10px;
+    height: 28px;
+}
